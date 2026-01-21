@@ -1,0 +1,37 @@
+
+Summary Statistics:
+   CustomerID     PurchaseDate       
+ Min.   : 1.00   Min.   :2023-01-02  
+ 1st Qu.:13.75   1st Qu.:2023-03-27  
+ Median :26.00   Median :2023-06-22  
+ Mean   :25.90   Mean   :2023-06-26  
+ 3rd Qu.:38.00   3rd Qu.:2023-09-23  
+ Max.   :50.00   Max.   :2023-12-31  
+    ProductCategory  SalesAmount    
+ Books      :132    Min.   : 14.20  
+ Clothing   :121    1st Qu.: 38.10  
+ Electronics:130    Median : 53.52  
+ Home       :117    Mean   : 61.48  
+                    3rd Qu.: 77.20  
+                    Max.   :210.44  
+    Region          PurchaseMonth     
+ Length:500         Length:500        
+ Class :character   Class :character  
+ Mode  :character   Mode  :character  
+                                      
+                                      
+                                      
+ SaleCategory      
+ Length:500        
+ Class :character  
+ Mode  :character  
+                   
+                   
+                   
+
+Sales by Category:
+  ProductCategory SalesAmount
+1           Books     7892.38
+2        Clothing     7284.42
+3     Electronics     8190.81
+4            Home     7373.84

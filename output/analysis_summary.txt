@@ -1,0 +1,22 @@
+
+=== Sales Analysis Report ===
+
+Overall Statistics:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  14.20   38.10   53.52   61.48   77.20  210.44 
+
+
+Sales by Category:
+        Group    x.Total  x.Average    x.Count
+1       Books 7892.38000   59.79076  132.00000
+2    Clothing 7284.42000   60.20182  121.00000
+3 Electronics 8190.81000   63.00623  130.00000
+4        Home 7373.84000   63.02427  117.00000
+
+
+Sales by Region:
+  Group    x.Total  x.Average    x.Count
+1  East 8555.52000   61.11086  140.00000
+2 North 7498.09000   60.96008  123.00000
+3 South 7057.31000   63.01170  112.00000
+4  West 7630.53000   61.04424  125.00000
